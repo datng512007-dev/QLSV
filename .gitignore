@@ -1,0 +1,13 @@
+# Thu muc bien dich
+bin/
+out/
+*.class
+
+# File he thong
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
